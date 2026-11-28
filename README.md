@@ -1,5 +1,7 @@
 # Bangla Dialect Translator — বাংলা উপভাষা অনুবাদক
 
+**Live: https://bangla-dialect-translator.vercel.app/**
+
 Translate between Bangladeshi dialects and Standard Bangla: **Standard Bangla, Noakhali, Barishal, Chittagong, Sylhet, Mymensingh, Rangpur and Dhakaiya** — in any direction.
 
 This is a separate project from Chithi.
