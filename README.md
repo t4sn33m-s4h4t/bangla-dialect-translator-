@@ -6,6 +6,10 @@ Translate between Bangladeshi dialects and Standard Bangla: **Standard Bangla, N
 
 This is a separate project from Chithi.
 
+## Screenshot
+
+![Bangla Dialect Translator](screenshot.png)
+
 ## What it is (beta)
 
 - **Translate tab** — dialect pickers, swap control, Bengali / Roman script detection, word-level change chips, a self-rated confidence label, and a Standard Bangla "bridge check" on dialect → dialect routes.
